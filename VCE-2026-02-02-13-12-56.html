@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LabTech | نظام البلاغات الذكي</title>
+    <style>
+        :root {
+            --blue: #1a3a5f;
+            --gold: #d4af37;
+            --white: #ffffff;
+            --light-blue: #f0f4f8;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--light-blue);
+            color: var(--blue);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            background: var(--white);
+            width: 90%;
+            max-width: 500px;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-top: 5px solid var(--gold);
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--blue);
+            margin-bottom: 10px;
+        }
+
+        .logo span { color: var(--gold); }
+
+        p { color: #666; font-size: 0.9rem; }
+
+        .form-group {
+            margin-top: 25px;
+            text-align: right;
+        }
+
+        label { display: block; margin-bottom: 8px; font-weight: bold; }
+
+        select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--light-blue);
+            border-radius: 10px;
+            box-sizing: border-box;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        select:focus, textarea:focus { border-color: var(--gold); }
+
+        .btn-submit {
+            background-color: var(--blue);
+            color: var(--white);
+            border: none;
+            padding: 15px 30px;
+            border-radius: 10px;
+            font-size: 1rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 20px;
+            transition: 0.3s;
+            border: 1px solid transparent;
+        }
+
+        .btn-submit:hover {
+            background-color: var(--white);
+            color: var(--blue);
+            border: 1px solid var(--blue);
+        }
+
+        .tech-icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="tech-icon">💻</div>
+    <div class="logo">Lab<span>Tech</span></div>
+    <p>كلية الحاسوب وتكنولوجيا المعلومات</p>
+    <hr style="border: 0.5px solid #eee;">
+
+    <form>
+        <div class="form-group">
+            <label>رقم المعمل والجهاز</label>
+            <select required>
+                <option value="">اختر المعمل...</option>
+                <option>معمل 1 - PC-01</option>
+                <option>معمل 2 - PC-05</option>
+                </select>
+        </div>
+
+        <div class="form-group">
+            <label>نوع الطلب</label>
+            <select required>
+                <option>صيانة تقنية</option>
+                <option>مقترح تحسين</option>
+                <option>شكوى عامة</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>التفاصيل</label>
+            <textarea rows="4" placeholder="اشرح لنا المشكلة أو المقترح بوضوح..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">إرسال الطلب مجهول الهوية</button>
+    </form>
+</div>
+
+</body>
+</html>
